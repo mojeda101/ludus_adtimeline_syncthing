@@ -1,0 +1,22 @@
+---
+galaxy_info:
+  role_name: ludus_adtimeline_syncthing
+  author: mojeda101
+  description: "A Ludus role with Splunk and a Syncthing sidecar to sync into a shared folder and inputs the Data into the Splunk ADTimeline App."
+  license: GPLv3
+  min_ansible_version: "2.10"
+  platforms:
+    - name: Debian
+      versions:
+        - buster
+        - bullseye
+        - bookworm
+    - name: Ubuntu
+      versions:
+        - bionic
+        - focal
+        - jammy
+dependencies:
+  - geerlingguy.docker
+collections:
+  - Community.docker

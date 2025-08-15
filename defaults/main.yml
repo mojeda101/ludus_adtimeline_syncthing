@@ -1,0 +1,16 @@
+---
+# Syncthing ports + runtime
+ludus_adtimeline_sync_puid: 1000
+ludus_adtimeline_sync_pgid: 1000
+ludus_adtimeline_sync_tz: "UTC"
+ludus_adtimeline_sync_gui_port: 8384
+ludus_adtimeline_sync_port_tcp: 22000
+ludus_adtimeline_sync_port_udp: 22000
+ludus_adtimeline_sync_discovery_port: 21027
+
+# Splunk ports
+ludus_adtimeline_splunk_web_port: 8000
+
+# .env values (also exposed to Splunk in compose)
+ludus_adtimeline_splunk_password: "forensics"  # override in inventory/group_vars
+
