@@ -14,6 +14,8 @@ It is used for personal testing and learning ADTimeline in a Lab.
 > You can put the ADTimeline files in /opt/adtimeline/adtimeline_input and skip the whole syncthing part.
 > Default Splunk Webgui credentials are admin:forensics
 
+You have to setup syncthing to sync the files into the  folder `/opt/adtimeline/adtimeline_input`. 
+
 For how to get the ADTimeline files to ingest lookup the [ADTimeline Repo.](https://github.com/ANSSI-FR/ADTimeline?tab=readme-ov-file#files)
 
 - timeline_%DOMAINFQDN%.csv: The timeline generated with the AD replication metadata of objects retrieved.
@@ -41,7 +43,7 @@ Available variables are listed below, along with default values (see `defaults/m
 # Syncthing conf
 ludus_adtimeline_sync_puid: 1000
 ludus_adtimeline_sync_pgid: 1000
-ludus_adtimeline_sync_tz: "UTC"
+ludus_adtimeline_sync_tz: "Etc/UTC"
 ludus_adtimeline_sync_gui_port: 8384
 ludus_adtimeline_sync_port_tcp: 22000
 ludus_adtimeline_sync_port_udp: 22000
