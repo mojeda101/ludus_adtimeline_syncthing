@@ -5,8 +5,18 @@
     state: directory
     owner: "{{ ansible_user }}"
     group: "{{ ansible_user }}"
-    mode: "0770"
+    mode: "2775"
   become: true
+
+- name: Create folder adtimeline_input
+  ansible.builtin.file:
+    path: "/opt/adtimeline/adtimeline_input/.stfolder"
+    state: directory
+    owner: "{{ ansible_user }}"
+    group: "{{ ansible_user }}"
+    mode: "2775"
+  become: true
+
 
 - name: Copy .env
   ansible.builtin.template:

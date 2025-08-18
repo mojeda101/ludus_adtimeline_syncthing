@@ -6,7 +6,9 @@ It is used for personal testing and learning ADTimeline in a Lab.
 
 
 > [!WARNING]
-> At the moment I did not test out the syncthing part. It should work alright.
+> Permissions are set in syncthing for the user debian with id 1000:1000 
+> The webgui is at the moment not setup with authentication you have to set it up yourself.
+
 
 > [!NOTE]
 > You can put the ADTimeline files in /opt/adtimeline/adtimeline_input and skip the whole syncthing part.
@@ -18,6 +20,13 @@ For how to get the ADTimeline files to ingest lookup the [ADTimeline Repo.](http
 - logfile_%DOMAINFQDN%.log: Script log file. You will also find various information on the domain. (This file is not imported.)
 - ADobjects_%DOMAINFQDN%.xml: Objects of interest retrieved via LDAP.
 - gcADobjects_%DOMAINFQDN%.xml: Objects of interest retrieved via the Global Catalog.
+
+More Info:
+
+- [ADTimeline - Threathunting with Active Directory Data](https://www.youtube.com/watch?v=N7tnKuXbpiQ)
+- [Hunting with Active Directory Replication Metadata](https://posts.specterops.io/hunting-with-active-directory-replication-metadata-1dab2f681b19)
+- [Active Directory replication Metadata - Infosec Notes]( https://notes.qazeer.io/dfir/windows/ttps_analysis/activedirectory_replication_metadata)
+
 
 ## Requirements
 
